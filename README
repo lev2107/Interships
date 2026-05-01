@@ -1,0 +1,22 @@
+# 🪑 Furniture Estimator & Invoice Generator
+
+This tool helps you calculate estimated costs for custom furniture and generate professional PDF invoices for clients.
+
+---
+
+## 📌 Features
+
+- Input customer details (name, phone, location)
+- Select furniture and wood type
+- Enter dimensions (L×B×H)
+- Calculates estimated area and cost
+- Generates a detailed PDF invoice
+
+---
+
+## ✅ Requirements
+
+Install the required library:
+
+```bash
+pip install fpdf
